@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mento Parfum | مينتو بارفيوم — عطور فاخرة</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Brand Banner -->
+  <div class="prototype-ribbon">
+    <span>Mento Parfum | مينتو بارفيوم</span>
+  </div>
+
+  <!-- Header / Navbar -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand" aria-label="مينتو بارفيوم">
+        <div id="brand-logo-wrap" class="brand-logo-wrap">
+          <div class="brand-mark" aria-hidden="true">M</div>
+        </div>
+        <div class="brand-text">
+          <span class="brand-ar">مينتو بارفيوم</span>
+          <span class="brand-en">MENTO PARFUM</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="التنقل الرئيسي">
+        <a href="#featured-spotlight">الإصدار المميز</a>
+        <a href="#perfume-strip">صور العطور</a>
+        <a href="#mens-perfumes">عطور رجالي</a>
+        <a href="#womens-perfumes">عطور حريمي</a>
+        <a href="#checkout-section">إتمام الطلب</a>
+      </nav>
+
+      <button type="button" id="open-cart-btn" class="cart-trigger" aria-label="فتح سلة التسوق">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <path d="M16 10a4 4 0 0 1-8 0"></path>
+        </svg>
+        <span>السلة</span>
+        <span id="header-cart-count" class="cart-badge">0</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero-section" class="hero">
+    <div class="container hero-inner">
+      <div class="hero-content">
+        <span class="hero-tag">تشكيلة مينتو بارفيوم المختارة</span>
+        <h1>عطور تعبّر عن حضورك،<br />بأسلوب هادئ وفخامة متوازنة</h1>
+        <p class="hero-subtitle">
+          اكتشف مجموعتنا المختارة من العطور الرجالي والحريمي الفاخرة، مع تجربة طلب سريعة ومباشرة.
+        </p>
+        <div class="hero-actions">
+          <a href="#mens-perfumes" class="btn btn-primary">تصفح عطور رجالي</a>
+          <a href="#womens-perfumes" class="btn btn-outline-light">تصفح عطور حريمي</a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="hero-bottle-card">
+          <svg viewBox="0 0 200 260" class="hero-svg-bottle">
+            <defs>
+              <linearGradient id="oliveGlass" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#2D4A37" />
+                <stop offset="50%" stop-color="#1F3326" />
+                <stop offset="100%" stop-color="#142219" />
+              </linearGradient>
+              <linearGradient id="capGold" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#C9B37E" />
+                <stop offset="50%" stop-color="#E5D5A7" />
+                <stop offset="100%" stop-color="#B09860" />
+              </linearGradient>
+            </defs>
+            <!-- Cap -->
+            <rect x="74" y="24" width="52" height="34" rx="4" fill="url(#capGold)" />
+            <rect x="82" y="58" width="36" height="14" rx="2" fill="#9E8956" />
+            <!-- Bottle Body -->
+            <rect x="40" y="72" width="120" height="162" rx="16" fill="url(#oliveGlass)" stroke="#C9B37E" stroke-width="1.5" stroke-opacity="0.45" />
+            <!-- Inner Glass Reflection -->
+            <rect x="50" y="82" width="14" height="142" rx="7" fill="#FFFFFF" fill-opacity="0.08" />
+            <!-- Label -->
+            <rect x="58" y="114" width="84" height="84" rx="6" fill="#142219" stroke="#C5A059" stroke-width="1.2" />
+            <text x="100" y="148" text-anchor="middle" fill="#F7F9F7" font-family="Cairo, sans-serif" font-size="13" font-weight="800">MENTO</text>
+            <text x="100" y="166" text-anchor="middle" fill="#C5A059" font-family="Cairo, sans-serif" font-size="9" font-weight="600">PARFUM</text>
+            <line x1="76" y1="175" x2="124" y2="175" stroke="#C5A059" stroke-width="1.2" />
+            <text x="100" y="189" text-anchor="middle" fill="#F7F9F7" font-family="Cairo, sans-serif" font-size="9" font-weight="700">مينتو بارفيوم</text>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Catalog -->
+  <main class="catalog-main">
+    <!-- Featured / Newest Perfume Spotlight -->
+    <section id="featured-spotlight" class="spotlight-section">
+      <div class="container">
+        <div id="spotlight-container" class="spotlight-card" aria-live="polite">
+          <!-- Populated by JS (defaults to هاجس or featured=yes) -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Horizontal Sequential Visual Strip -->
+    <section id="perfume-strip" class="strip-section">
+      <div class="container">
+        <div class="section-header strip-header">
+          <div>
+            <span class="section-kicker">معرض متتابع — تشكيلة العطور</span>
+            <h2>صور العطور</h2>
+          </div>
+          <div class="strip-controls" aria-label="التحكم في شريط العطور">
+            <button type="button" id="strip-prev" class="strip-arrow-btn" aria-label="السابق">→</button>
+            <button type="button" id="strip-next" class="strip-arrow-btn" aria-label="التالي">←</button>
+          </div>
+        </div>
+        <div id="perfume-strip-track" class="perfume-strip-track" tabindex="0" aria-label="شريط تشكيلة العطور">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Men's Perfumes -->
+    <section id="mens-perfumes" class="catalog-section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">مجموعة الرجال</span>
+            <h2>عطور رجالي</h2>
+          </div>
+          <p class="section-desc">4 إصدارات رجالية مميزة</p>
+        </div>
+        <div id="mens-grid" class="products-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Women's Perfumes -->
+    <section id="womens-perfumes" class="catalog-section section-soft">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">مجموعة النساء</span>
+            <h2>عطور حريمي</h2>
+          </div>
+          <p class="section-desc">إصداران نسائيان أنيقان</p>
+        </div>
+        <div id="womens-grid" class="products-grid products-grid-two" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Checkout & Order Summary Section -->
+    <section id="checkout-section" class="checkout-section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">إتمام الشراء</span>
+            <h2>ملخص السلة وتأكيد الطلب</h2>
+          </div>
+          <p class="section-desc">أكمل بياناتك واختر وسيلة الدفع المناسبة لإتمام الطلب</p>
+        </div>
+
+        <div class="checkout-layout">
+          <!-- Order Summary Card -->
+          <div class="summary-card">
+            <div class="card-title-row">
+              <h3>سلة المشتريات</h3>
+              <button type="button" id="clear-cart-btn" class="text-btn" hidden>إفراغ السلة</button>
+            </div>
+
+            <div id="checkout-cart-items" class="cart-items-list">
+              <!-- Populated by JS -->
+            </div>
+
+            <div class="totals-box">
+              <div class="total-row">
+                <span>المجموع الفرعي للمنتجات</span>
+                <strong id="checkout-subtotal">0 ج.م</strong>
+              </div>
+              <div class="shipping-notice" role="note">
+                <svg class="notice-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <line x1="12" y1="16" x2="12" y2="12"></line>
+                  <line x1="12" y1="8" x2="12.01" y2="8"></line>
+                </svg>
+                <span>مصاريف الشحن تحدد حسب المحافظة ويتم تأكيدها مع الطلب</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Checkout Form Card -->
+          <form id="checkout-form" class="checkout-form-card" novalidate>
+            <h3>بيانات العميل والدفع</h3>
+
+            <div class="form-group">
+              <label for="customer-name">الاسم بالكامل <span class="required">*</span></label>
+              <input type="text" id="customer-name" name="customerName" placeholder="مثال: أحمد محمد علي" required />
+            </div>
+
+            <div class="form-row-two">
+              <div class="form-group">
+                <label for="customer-phone">رقم الهاتف <span class="required">*</span></label>
+                <input type="tel" id="customer-phone" name="customerPhone" placeholder="مثال: 010XXXXXXXX" dir="ltr" required />
+              </div>
+
+              <div class="form-group">
+                <label for="customer-governorate">المحافظة <span class="required">*</span></label>
+                <input type="text" id="customer-governorate" name="governorate" placeholder="مثال: القاهرة، الجيزة، الإسكندرية..." required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="customer-address">العنوان بالتفصيل <span class="required">*</span></label>
+              <textarea id="customer-address" name="customerAddress" rows="2" placeholder="المدينة/الحي، اسم الشارع، رقم العمارة والدور..." required></textarea>
+            </div>
+
+            <div class="form-group">
+              <label for="customer-notes">ملاحظات إضافية (اختياري)</label>
+              <textarea id="customer-notes" name="notes" rows="2" placeholder="أي تفاصيل إضافية بخصوص الطلب أو التوصيل..."></textarea>
+            </div>
+
+            <div class="form-group">
+              <span class="form-label">طريقة الدفع <span class="required">*</span></span>
+              <div class="payment-options" role="radiogroup" aria-label="طريقة الدفع">
+                <!-- Vodafone Cash -->
+                <label class="payment-option">
+                  <input type="radio" name="paymentMethod" value="vodafone_cash" checked />
+                  <div class="payment-option-header">
+                    <span class="payment-title">
+                      <svg class="payment-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <rect x="5" y="2" width="14" height="20" rx="2"></rect>
+                        <line x1="12" y1="18" x2="12.01" y2="18"></line>
+                      </svg>
+                      فودافون كاش
+                    </span>
+                    <span class="payment-badge">تحويل محفظة</span>
+                  </div>
+                  <div class="payment-details" data-payment-panel="vodafone_cash">
+                    <div class="copy-row">
+                      <span class="wallet-number" dir="ltr">01095658337</span>
+                      <button type="button" class="copy-btn" data-copy="01095658337">نسخ</button>
+                    </div>
+                    <p class="payment-note">يرجى إرسال صورة إيصال التحويل (سكرين شوت) عبر واتساب لتأكيد الطلب.</p>
+                  </div>
+                </label>
+
+                <!-- Etisalat Cash -->
+                <label class="payment-option">
+                  <input type="radio" name="paymentMethod" value="etisalat_cash" />
+                  <div class="payment-option-header">
+                    <span class="payment-title">
+                      <svg class="payment-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <rect x="2" y="5" width="20" height="14" rx="2"></rect>
+                        <line x1="2" y1="10" x2="22" y2="10"></line>
+                      </svg>
+                      اتصالات كاش
+                    </span>
+                    <span class="payment-badge">تحويل محفظة</span>
+                  </div>
+                  <div class="payment-details" data-payment-panel="etisalat_cash">
+                    <div class="copy-row">
+                      <span class="wallet-number" dir="ltr">01129146398</span>
+                      <button type="button" class="copy-btn" data-copy="01129146398">نسخ</button>
+                    </div>
+                    <p class="payment-note">يرجى إرسال صورة إيصال التحويل (سكرين شوت) عبر واتساب لتأكيد الطلب.</p>
+                  </div>
+                </label>
+
+                <!-- InstaPay -->
+                <label class="payment-option">
+                  <input type="radio" name="paymentMethod" value="instapay" />
+                  <div class="payment-option-header">
+                    <span class="payment-title">
+                      <svg class="payment-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                      </svg>
+                      إنستاباي
+                    </span>
+                    <span class="payment-badge">تحويل فوري</span>
+                  </div>
+                  <div class="payment-details" data-payment-panel="instapay">
+                    <div class="copy-row">
+                      <span class="wallet-number" dir="ltr">01221789052</span>
+                      <button type="button" class="copy-btn" data-copy="01221789052">نسخ</button>
+                    </div>
+                    <p class="payment-note">يرجى إرسال صورة إيصال التحويل (سكرين شوت) عبر واتساب لتأكيد الطلب.</p>
+                  </div>
+                </label>
+
+                <!-- Cash on Delivery -->
+                <label class="payment-option">
+                  <input type="radio" name="paymentMethod" value="cod" />
+                  <div class="payment-option-header">
+                    <span class="payment-title">
+                      <svg class="payment-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <rect x="2" y="6" width="20" height="12" rx="2"></rect>
+                        <circle cx="12" cy="12" r="2.5"></circle>
+                      </svg>
+                      الدفع نقداً عند الاستلام
+                    </span>
+                    <span class="payment-badge badge-neutral">عند التسليم</span>
+                  </div>
+                  <div class="payment-details" data-payment-panel="cod">
+                    <p class="payment-note">يتم سداد قيمة الطلب ومصاريف الشحن نقداً للمندوب عند استلام الشحنة.</p>
+                  </div>
+                </label>
+              </div>
+            </div>
+
+            <div id="transfer-source-group" class="form-group transfer-source-group">
+              <label for="transfer-source-input" id="transfer-source-label">
+                رقم المحفظة الذي ستحول منه لتأكيد الدفع <span class="required">*</span>
+              </label>
+              <input
+                type="tel"
+                id="transfer-source-input"
+                name="transferSource"
+                placeholder="مثال: 010XXXXXXXX"
+                dir="ltr"
+                required
+              />
+            </div>
+
+            <div id="form-error" class="form-error" role="alert" hidden></div>
+
+            <button type="submit" id="confirm-order-btn" class="btn btn-primary btn-block btn-lg">
+              إتمام الطلب
+            </button>
+          </form>
+
+          <!-- In-page Order Confirmation -->
+          <div id="order-confirmation" class="order-confirmation-card" hidden aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Slide-over Cart Drawer -->
+  <div id="cart-backdrop" class="cart-backdrop" hidden></div>
+  <aside id="cart-drawer" class="cart-drawer" aria-label="سلة التسوق" aria-hidden="true">
+    <div class="drawer-header">
+      <h3>سلة التسوق</h3>
+      <button type="button" id="close-cart-btn" class="icon-btn" aria-label="إغلاق السلة">✕</button>
+    </div>
+    <div id="drawer-cart-items" class="drawer-body"></div>
+    <div class="drawer-footer">
+      <div class="total-row">
+        <span>المجموع الفرعي للمنتجات</span>
+        <strong id="drawer-subtotal">0 ج.م</strong>
+      </div>
+      <div class="shipping-notice compact">
+        <span>مصاريف الشحن تحدد حسب المحافظة ويتم تأكيدها مع الطلب</span>
+      </div>
+      <a href="#checkout-section" id="go-to-checkout-btn" class="btn btn-primary btn-block">
+        متابعة لإتمام الطلب
+      </a>
+    </div>
+  </aside>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>Mento Parfum | مينتو بارفيوم</strong>
+        <span>متجر عطور فاخرة</span>
+      </div>
+      <div class="footer-meta">
+        <span>الطلبات عبر واتساب: <span dir="ltr">01129146398</span></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
